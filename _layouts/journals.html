@@ -9,7 +9,7 @@ title: Journal
 <!-- <p><em>i unpublished the journals from pre 2022. hahah jokes on you</em></p> -->
 </div>
 
-  <a href="https://psalteryandlyre.org/2025/09/15/fossil-fuel/" style="font-weight: 500;font-size:120%;text-decoration:underline;"> fossil fuel</a><span style="font-weight: 400;font-size:80%;opacity:80%;"><i> ↗ Psaltery and Lyre</i>, September 15, 2025</span><br>
+  <!-- <a href="https://psalteryandlyre.org/2025/09/15/fossil-fuel/" style="font-weight: 500;font-size:120%;text-decoration:underline;"> fossil fuel</a><span style="font-weight: 400;font-size:80%;opacity:80%;"><i> ↗ Psaltery and Lyre</i>, September 15, 2025</span><br> -->
 
   {% for x in site.journals reversed %}
 
@@ -17,7 +17,8 @@ title: Journal
 
     <a href="{{ site.baseurl }}{{ x.url }}" style="font-weight: 500;font-size:120%;text-decoration:underline;"> {{ x.title }}</a>
     <!-- <span style="font-weight: 400;font-size:80%;opacity:80%;"> {{ x.date | date:"%B %-d, %Y" }} / {{ x.content | number_of_words }} words</span> -->
-    <span style="font-weight: 400;font-size:80%;opacity:80%;"> {{ x.date | date:"%B %-d, %Y" }}</span>
+
+    <span style="font-weight: 400;font-size:80%;opacity:80%;"> {{ x.date | date:"%B %Y" }}</span>
     <br>
 
     <!-- UNCOMMENT BLOCK ABOVE TO RESTORE JOURNAL -->

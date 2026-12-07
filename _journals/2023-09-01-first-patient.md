@@ -12,13 +12,13 @@ Good morning, Rosemarie,
 <br>
 <br>There you are on the table.
 <br>In my head, I’m giving you the script:
-<br>**Hi, I’m a medical student,
-<br>What brings you in today,** but I know
+<br><i>Hi, I’m a medical student,
+<br>What brings you in today,</i> but I know
 <br>you aren’t speaking,
 <br>you couldn’t, even if you tried.
 <br>You don’t even know we’re here.
 <br>
-<br>Rosemarie – I’m sorry we had to meet under such circumstances.
+<br>Rosemarie—I’m sorry we had to meet under such circumstances.
 <br>It’s not exactly inviting, is it?
 <br>Formaldehyde. Fluorescent light.
 <br>Us ten fresh-faced first-years
@@ -42,13 +42,13 @@ Good morning, Rosemarie,
 <br>that close to your warm, beating heart.
 <br>
 <br>I place the cloth back over your face
-<br>**How are you sleeping lately? Does pain ever wake you up at night?**
+<br><i>How are you sleeping lately? Does pain ever wake you up at night?</i>
 <br>I cut clumsy through layers of fat
-<br>**How is your appetite? Three meals a day?**
+<br><i>How is your appetite? Three meals a day?</i>
 <br>I slice the femoral artery in two,
 <br>and I kill you a second time.
 <br>
-<br>Rosemarie – I’m sorry about that artery.
+<br>Rosemarie—I’m sorry about that artery.
 <br>I’m sorry that vessel can no longer propel you
 <br>to crawl back into bed, wade into the river,
 <br>or walk down the aisle.
