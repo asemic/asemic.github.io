@@ -2,7 +2,6 @@
 layout: default
 ---
 
-
 <body>
 
 
@@ -13,10 +12,10 @@ layout: default
   {{ page.date | date: "%B %-d, %Y" }}</span> 
   <!-- <span style="float:right;">{% include readtime.html %}</span></p> -->
 	</div>
-  <br> <a style="font-size:0.9em;line-height: 1.6;">
+  <br> <div style="font-size:0.9em;line-height: 1.6;" class="poem">
   <!-- <br> <a style="font-size:0.77em; padding-left:2em; text-indent:-2em;"> -->
   {{ content }}
-  </a>
+  </div>
   <br>
   <p>
       {% for tag in page.tags %}

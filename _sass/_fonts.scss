@@ -6,9 +6,10 @@ html { font-family: 'Inter', 'Helvetica', sans-serif; font-display: swap; }
 @supports (font-variation-settings: normal) {
   html { font-family: 'Inter', 'Helvetica', sans-serif; }
 }
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
 
 p, footer {
-	font-family: "Lora", serif;
+	font-family: "EB Garamond", serif;
 }
 
 h2 {
@@ -16,5 +17,5 @@ h2 {
 }
 
 .journallist, .grid-item, .grid-container, .homepagelist, {
-	font-family: "Lora", serif;
+	font-family: "EB Garamond", serif;
 }

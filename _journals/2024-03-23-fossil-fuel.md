@@ -4,51 +4,48 @@ title: fossil fuel
 layout: post
 published: true
 ---
-<!-- 
-and again, i'm digging / for the hand around my neck / for those mud-blind eyes / for that tasteless thing to chew / and swallow / <br>
-<br>
-/ for the swallow outside the window while my father bangs on the bedroom door /  for the bathroom's stone cold floor / for that finger in my mouth / for that tasteless thing to shove / and spit / for <br>
-<br>
-confession. / i'm digging, again, for gray soil caked in my fingertips / for an altar boy's fingers holding mine / for the priest's facsimile words / for<br>
-<br>
-school uniform and tennis shoes standing in the pulpit / for feet sunken into the lake's muddy sand / for gravel-scarred hands / for <br>
-<br>
-rocks pelted at my back / i'm digging, parched-tongue, for all-eyes-on-me for heads-down-thumbs-up for signs of the cross / for<br>
-<br>
-hands wandering silent / for the hem of my skirt / for bitten pillow / for bitten tongue / for hand on mouth / for held breath<br>
-<br>
-for the kneeling, writhing child at the center of the earth.
- -->
-  <p style="line-height: 1.5;">
-and again, i’m digging / for the hand  
-<br>around my neck / for those mud-  
-<br>blind eyes / for that tasteless thing  
-<br>to chew / and swallow / 
-<br>
-<br>/ for the swallow outside the window  
-<br>while my father bangs on the bedroom  
-<br>door /  for the bathroom’s stone cold floor /  
-<br>for that finger in my mouth / for 
-<br>
-<br>confession. / i’m digging, again,  
-<br>for gray soil caked in my fingertips /  
-<br>for an altar boy’s fingers holding  
-<br>mine / for the priest’s facsimile words / for
-<br>
-<br>school uniform and tennis shoes  
-<br>standing in the pulpit / for feet sunken  
-<br>into the lake’s muddy sand / for gravel  
-<br>-scarred hands / for 
-<br>
-<br>rocks pelted at my back / i’m digging,   
-<br>parched-tongue, for all-eyes-on-me   
-<br>for heads-down-thumbs-up for signs  
-<br>of the cross / for
-<br>
-<br>hands wandering silent / for the hem  
-<br>of my skirt / for bitten pillow / for bitten  
-<br>tongue / for hand on mouth / for held breath
-<br>
-<br>for the kneeling, writhing child  
-<br>at the center of the earth.
-</p>
+<div class="stanza">
+<p>and again, i’m digging / for the hand  </p>
+<p>around my neck / for those mud-  </p>
+<p>blind eyes / for that tasteless thing  </p>
+<p>to chew / and swallow / </p>
+</div>
+
+<div class="stanza">
+<p>/ for the swallow outside the window  </p>
+<p>while my father bangs on the bedroom  </p>
+<p>door /  for the bathroom’s stone cold floor /  </p>
+<p>for that finger in my mouth / for </p>
+</div>
+
+<div class="stanza">
+<p>confession. / i’m digging, again,  </p>
+<p>for gray soil caked in my fingertips /  </p>
+<p>for an altar boy’s fingers holding  </p>
+<p>mine / for the priest’s facsimile words / for</p>
+</div>
+
+<div class="stanza">
+<p>school uniform and tennis shoes  </p>
+<p>standing in the pulpit / for feet sunken  </p>
+<p>into the lake’s muddy sand / for gravel  </p>
+<p>-scarred hands / for </p>
+</div>
+
+<div class="stanza">
+<p>rocks pelted at my back / i’m digging,   </p>
+<p>parched-tongue, for all-eyes-on-me   </p>
+<p>for heads-down-thumbs-up for signs  </p>
+<p>of the cross / for</p>
+</div>
+
+<div class="stanza">
+<p>hands wandering silent / for the hem  </p>
+<p>of my skirt / for bitten pillow / for bitten  </p>
+<p>tongue / for hand on mouth / for held breath</p>
+</div>
+
+<div class="stanza">
+<p>for the kneeling, writhing child  </p>
+<p>at the center of the earth.</p>
+</div>
